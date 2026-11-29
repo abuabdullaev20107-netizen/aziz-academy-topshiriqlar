@@ -1,0 +1,6 @@
+ism = input()
+jonatuvchi = input()
+print(f"Hurmatli {ism},")
+print("Sizni tabriklaymiz!")
+print("Hurmat bilan,")
+print(f"{jonatuvchi}")
